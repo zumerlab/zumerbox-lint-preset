@@ -1,0 +1,49 @@
+{
+  "name": "@zumerbox/lint-preset",
+  "version": "0.1.0",
+  "description": "ESLint, Stylelint and Prettier presets bundled as ready-to-run binaries",
+  "main": "./bin/lint-js.js",
+  "bin": {
+    "lint-js": "./bin/lint-js.js",
+    "lint-css": "./bin/lint-css.js",
+    "lint-scss": "./bin/lint-scss.js",
+    "format": "./bin/format.js"
+  },
+  "files": [
+    "bin",
+    "config"
+  ],
+  "scripts": {
+    "bump": "npx @zumerbox/bump",
+    "postbump": "npx @zumerbox/changelog && git add CHANGELOG.md && git commit -m \"Bumped version\" && git push --follow-tags"
+  },
+  "author": "Juan Martin Muda",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zumerlab/zumerbox-lint-preset.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zumerlab/zumerbox-lint-preset/issues"
+  },
+  "homepage": "https://github.com/zumerlab/zumerbox-lint-preset#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "lint",
+    "eslint",
+    "stylelint",
+    "prettier",
+    "preset",
+    "zumerbox"
+  ],
+  "dependencies": {
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "stylelint": "^16.2.1",
+    "stylelint-config-standard": "^36.0.0",
+    "stylelint-config-standard-scss": "^13.0.0",
+    "prettier": "^3.2.5"
+  }
+}
